@@ -229,72 +229,133 @@
     .hero-right-summer {
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, #4AAF6E 0%, #2D8C4E 40%, #1E6B38 100%);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      background: linear-gradient(175deg, #5CBF7A 0%, #3A9E58 25%, #2D8C4E 50%);
+    }
+
+    /* Grass texture along the divider */
+    .hero-right-summer::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 60px;
+      background:
+        radial-gradient(ellipse at 10% 100%, #1E6B38 0%, transparent 50%),
+        radial-gradient(ellipse at 30% 100%, #2D8C4E 0%, transparent 40%),
+        radial-gradient(ellipse at 55% 100%, #1E6B38 0%, transparent 45%),
+        radial-gradient(ellipse at 75% 100%, #2D8C4E 0%, transparent 50%),
+        radial-gradient(ellipse at 90% 100%, #1E6B38 0%, transparent 40%);
+      z-index: 1;
     }
 
     .hero-right-winter {
       position: absolute;
       bottom: 0; left: 0; right: 0;
       height: 45%;
-      background: linear-gradient(180deg, rgba(27,108,168,0) 0%, #1B6CA8 30%, #E8F4FD 100%);
-      display: flex;
-      align-items: flex-end;
-      justify-content: center;
-      padding-bottom: 3rem;
+      background: linear-gradient(175deg, #2E7EB8 0%, #4A9BD4 40%, #C8E4F5 75%, #EDF6FC 100%);
+    }
+
+    /* Snow drift texture */
+    .hero-right-winter::before {
+      content: '';
+      position: absolute;
+      top: -20px; left: 0; right: 0;
+      height: 40px;
+      background:
+        radial-gradient(ellipse at 15% 0%, rgba(200,228,245,0.9) 0%, transparent 60%),
+        radial-gradient(ellipse at 45% 0%, rgba(237,246,252,0.8) 0%, transparent 50%),
+        radial-gradient(ellipse at 75% 0%, rgba(200,228,245,0.9) 0%, transparent 55%);
     }
 
     .season-label {
-      font-size: 4rem;
+      position: absolute;
       font-weight: 900;
-      letter-spacing: -0.04em;
-      line-height: 1;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
       text-align: center;
+      z-index: 2;
     }
 
     .season-summer {
-      color: rgba(255,255,255,0.1);
-      font-size: 6rem;
+      top: 18%;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: clamp(3rem, 6vw, 5rem);
+      color: rgba(255,255,255,0.12);
+      text-shadow: 0 2px 20px rgba(0,0,0,0.05);
     }
 
     .season-winter {
-      color: rgba(26,26,26,0.08);
-      font-size: 4rem;
+      bottom: 12%;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      color: rgba(27,108,168,0.12);
     }
 
     .hero-right-divider {
       position: absolute;
       top: 55%; left: 0; right: 0;
-      height: 4px;
-      background: var(--white);
-      z-index: 2;
+      height: 2px;
+      background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.6) 20%, rgba(255,255,255,0.9) 50%, rgba(255,255,255,0.6) 80%, transparent 100%);
+      z-index: 4;
     }
 
     .hero-right-badge {
       position: absolute;
       top: 50%; left: 50%;
       transform: translate(-50%, -50%);
-      z-index: 3;
-      background: var(--white);
+      z-index: 5;
+      width: 110px; height: 110px;
       border-radius: 50%;
-      width: 100px; height: 100px;
+      background: var(--white);
+      box-shadow: 0 4px 24px rgba(0,0,0,0.12), 0 0 0 3px rgba(255,255,255,0.5);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+      gap: 0.15rem;
     }
 
-    .badge-icon { font-size: 1.8rem; }
+    .badge-svg { width: 36px; height: 36px; }
+
     .badge-text {
-      font-size: 0.6rem;
-      font-weight: 800;
-      letter-spacing: 0.1em;
+      font-size: 0.58rem;
+      font-weight: 900;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--dark);
-      margin-top: 0.15rem;
+      line-height: 1;
+    }
+
+    .badge-sub {
+      font-size: 0.52rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--mid);
+      line-height: 1;
+    }
+
+    /* Season icons floating */
+    .season-icon {
+      position: absolute;
+      z-index: 3;
+      opacity: 0.15;
+    }
+
+    .season-icon svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .icon-sun {
+      top: 8%; right: 10%;
+      width: 80px; height: 80px;
+    }
+
+    .icon-flake {
+      bottom: 8%; left: 12%;
+      width: 60px; height: 60px;
     }
 
     /* ── SECTION BASE ── */
@@ -800,16 +861,58 @@
       </div>
     </div>
     <div class="hero-right">
-      <div class="hero-right-summer">
-        <div class="season-label season-summer">MOW</div>
+      <div class="hero-right-summer"></div>
+      <div class="season-label season-summer">MOW</div>
+
+      <!-- Sun icon -->
+      <div class="season-icon icon-sun">
+        <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="40" cy="40" r="16" stroke="white" stroke-width="2.5"/>
+          <line x1="40" y1="8" x2="40" y2="18" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="40" y1="62" x2="40" y2="72" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="8" y1="40" x2="18" y2="40" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="62" y1="40" x2="72" y2="40" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="17.3" y1="17.3" x2="24.4" y2="24.4" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="55.6" y1="55.6" x2="62.7" y2="62.7" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="17.3" y1="62.7" x2="24.4" y2="55.6" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="55.6" y1="24.4" x2="62.7" y2="17.3" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
       </div>
+
       <div class="hero-right-divider"></div>
-      <div class="hero-right-winter">
-        <div class="season-label season-winter">SNOW</div>
+
+      <div class="hero-right-winter"></div>
+      <div class="season-label season-winter">SNOW</div>
+
+      <!-- Snowflake icon -->
+      <div class="season-icon icon-flake">
+        <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <line x1="30" y1="4" x2="30" y2="56" stroke="#1B6CA8" stroke-width="2" stroke-linecap="round"/>
+          <line x1="7.5" y1="17" x2="52.5" y2="43" stroke="#1B6CA8" stroke-width="2" stroke-linecap="round"/>
+          <line x1="7.5" y1="43" x2="52.5" y2="17" stroke="#1B6CA8" stroke-width="2" stroke-linecap="round"/>
+          <line x1="30" y1="4" x2="24" y2="10" stroke="#1B6CA8" stroke-width="2" stroke-linecap="round"/>
+          <line x1="30" y1="4" x2="36" y2="10" stroke="#1B6CA8" stroke-width="2" stroke-linecap="round"/>
+          <line x1="30" y1="56" x2="24" y2="50" stroke="#1B6CA8" stroke-width="2" stroke-linecap="round"/>
+          <line x1="30" y1="56" x2="36" y2="50" stroke="#1B6CA8" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="30" cy="30" r="4" stroke="#1B6CA8" stroke-width="1.5"/>
+        </svg>
       </div>
+
+      <!-- Year-Round Badge -->
       <div class="hero-right-badge">
-        <div class="badge-icon">🔄</div>
+        <svg class="badge-svg" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Circular arrows -->
+          <path d="M18 4C25.7 4 32 10.3 32 18" stroke="#2D8C4E" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M18 32C10.3 32 4 25.7 4 18" stroke="#1B6CA8" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Arrow heads -->
+          <path d="M30 13L32 18L27 18" stroke="#2D8C4E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M6 23L4 18L9 18" stroke="#1B6CA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Center leaf/flake combo -->
+          <circle cx="18" cy="18" r="3" fill="#2D8C4E" opacity="0.6"/>
+          <circle cx="18" cy="18" r="1.5" fill="#1B6CA8" opacity="0.8"/>
+        </svg>
         <div class="badge-text">Year-Round</div>
+        <div class="badge-sub">Service</div>
       </div>
     </div>
   </section>
