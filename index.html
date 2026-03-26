@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mow to Snow Seasonal Solutions | Lawn Care & Snow Removal · Minneapolis, MN</title>
+  <meta name="description" content="Mow to Snow Seasonal Solutions — owner-operated lawn care, snow removal, landscaping & pressure washing. Serving Minneapolis, Robbinsdale & surrounding areas. Call (612) 408-6260." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green:     #2D8C4E;
+      --green-dk:  #1E6B38;
+      --green-lt:  #4AAF6E;
+      --sky:       #1B6CA8;
+      --snow:      #E8F4FD;
+      --earth:     #3A2E22;
+      --dark:      #1A1A1A;
+      --cream:     #FAFAF5;
+      --white:     #FFFFFF;
+      --mid:       #7A8070;
+      --sand:      #F0ECDF;
+      --orange:    #E87A2A;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background: var(--cream);
+      color: var(--dark);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5%;
+      height: 68px;
+      background: rgba(26,26,26,0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(45,140,78,0.25);
+    }
+
+    .nav-logo {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--white);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-logo .green { color: var(--green-lt); }
+    .nav-logo .snow-icon { color: var(--snow); }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.55);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--green-lt); }
+
+    .nav-cta {
+      background: var(--green) !important;
+      color: var(--white) !important;
+      padding: 0.5rem 1.25rem;
+      border-radius: 6px;
+      font-weight: 700 !important;
+      transition: background 0.2s !important;
+    }
+
+    .nav-cta:hover { background: var(--green-lt) !important; }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      overflow: hidden;
+    }
+
+    .hero-left {
+      background: var(--dark);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 120px 5% 80px 8%;
+      position: relative;
+    }
+
+    .hero-left::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 70% 50%, rgba(45,140,78,0.1) 0%, transparent 60%);
+    }
+
+    .hero-left > * { position: relative; z-index: 1; }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--green-lt);
+      margin-bottom: 1.5rem;
+      font-weight: 600;
+    }
+
+    .hero-tag::before {
+      content: '';
+      width: 30px; height: 2px;
+      background: var(--green);
+    }
+
+    .hero h1 {
+      font-size: clamp(3rem, 6vw, 4.5rem);
+      font-weight: 900;
+      line-height: 1.0;
+      color: var(--white);
+      letter-spacing: -0.03em;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 .green { color: var(--green-lt); }
+
+    .hero-desc {
+      font-size: 1.05rem;
+      color: rgba(255,255,255,0.6);
+      max-width: 420px;
+      font-weight: 300;
+      line-height: 1.8;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 3rem;
+    }
+
+    .btn-green {
+      display: inline-block;
+      background: var(--green);
+      color: var(--white);
+      padding: 0.9rem 2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .btn-green:hover { background: var(--green-lt); transform: translateY(-1px); }
+
+    .btn-outline {
+      display: inline-block;
+      border: 2px solid rgba(255,255,255,0.25);
+      color: rgba(255,255,255,0.8);
+      padding: 0.9rem 2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .btn-outline:hover { border-color: var(--green-lt); color: var(--green-lt); }
+
+    .hero-trust {
+      display: flex;
+      gap: 2.5rem;
+    }
+
+    .trust-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .trust-num {
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--green-lt);
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+
+    .trust-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.35);
+      margin-top: 0.2rem;
+    }
+
+    .hero-right {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-right-summer {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, #4AAF6E 0%, #2D8C4E 40%, #1E6B38 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-right-winter {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 45%;
+      background: linear-gradient(180deg, rgba(27,108,168,0) 0%, #1B6CA8 30%, #E8F4FD 100%);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding-bottom: 3rem;
+    }
+
+    .season-label {
+      font-size: 4rem;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      text-align: center;
+    }
+
+    .season-summer {
+      color: rgba(255,255,255,0.1);
+      font-size: 6rem;
+    }
+
+    .season-winter {
+      color: rgba(26,26,26,0.08);
+      font-size: 4rem;
+    }
+
+    .hero-right-divider {
+      position: absolute;
+      top: 55%; left: 0; right: 0;
+      height: 4px;
+      background: var(--white);
+      z-index: 2;
+    }
+
+    .hero-right-badge {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 3;
+      background: var(--white);
+      border-radius: 50%;
+      width: 100px; height: 100px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    }
+
+    .badge-icon { font-size: 1.8rem; }
+    .badge-text {
+      font-size: 0.6rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--dark);
+      margin-top: 0.15rem;
+    }
+
+    /* ── SECTION BASE ── */
+    section { padding: 6rem 5%; }
+
+    .label {
+      font-size: 0.72rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 0.85rem;
+      font-weight: 700;
+    }
+
+    .title {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.25rem;
+    }
+
+    .sub {
+      font-size: 0.95rem;
+      color: var(--mid);
+      font-weight: 300;
+      line-height: 1.85;
+      max-width: 520px;
+    }
+
+    /* ── SERVICES ── */
+    .services {
+      background: var(--white);
+    }
+
+    .services-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 3rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.25rem;
+    }
+
+    .service-card {
+      background: var(--cream);
+      border-radius: 10px;
+      padding: 2rem 1.5rem;
+      border: 2px solid transparent;
+      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--green);
+      box-shadow: 0 12px 35px rgba(45,140,78,0.08);
+    }
+
+    .service-card-icon { font-size: 2.5rem; margin-bottom: 1.25rem; }
+
+    .service-card-name {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--dark);
+      margin-bottom: 0.5rem;
+      letter-spacing: -0.01em;
+    }
+
+    .service-card-desc {
+      font-size: 0.82rem;
+      color: var(--mid);
+      font-weight: 300;
+      line-height: 1.65;
+    }
+
+    .service-card-season {
+      display: inline-block;
+      margin-top: 1rem;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.75rem;
+      border-radius: 20px;
+    }
+
+    .season-s { background: rgba(45,140,78,0.1); color: var(--green); }
+    .season-w { background: rgba(27,108,168,0.1); color: var(--sky); }
+    .season-y { background: rgba(232,122,42,0.1); color: var(--orange); }
+
+    /* ── WHY US ── */
+    .why {
+      background: var(--dark);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .why .label { color: var(--green-lt); }
+    .why .title { color: var(--white); }
+
+    .why-body {
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.55);
+      font-weight: 300;
+      line-height: 1.85;
+      margin-bottom: 1rem;
+    }
+
+    .why-quote {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      font-style: italic;
+      color: var(--green-lt);
+      margin: 1.5rem 0;
+      padding-left: 1.25rem;
+      border-left: 3px solid var(--green);
+      line-height: 1.6;
+    }
+
+    .why-features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+    }
+
+    .why-feature {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 8px;
+      padding: 1.5rem;
+      transition: border-color 0.25s;
+    }
+
+    .why-feature:hover { border-color: rgba(45,140,78,0.4); }
+
+    .why-feature-icon { font-size: 1.5rem; margin-bottom: 0.75rem; }
+
+    .why-feature-name {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 0.35rem;
+    }
+
+    .why-feature-desc {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.4);
+      font-weight: 300;
+      line-height: 1.6;
+    }
+
+    /* ── REVIEWS ── */
+    .reviews {
+      background: var(--green);
+      padding: 5rem 5%;
+    }
+
+    .reviews .label { color: rgba(255,255,255,0.7); }
+    .reviews .title { color: var(--white); }
+
+    .reviews-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .review-card {
+      background: var(--white);
+      border-radius: 10px;
+      padding: 2rem;
+    }
+
+    .review-stars { font-size: 1rem; margin-bottom: 1rem; }
+
+    .review-text {
+      font-size: 0.88rem;
+      color: var(--dark);
+      line-height: 1.7;
+      margin-bottom: 1.25rem;
+      font-weight: 300;
+    }
+
+    .review-author {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--green-dk);
+    }
+
+    /* ── SERVICE AREAS ── */
+    .areas {
+      background: var(--cream);
+    }
+
+    .areas-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .areas-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: center;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .area-pill {
+      background: var(--white);
+      border: 1px solid rgba(45,140,78,0.2);
+      border-radius: 30px;
+      padding: 0.6rem 1.5rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--dark);
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .area-pill:hover {
+      border-color: var(--green);
+      background: rgba(45,140,78,0.05);
+    }
+
+    /* ── CTA ── */
+    .cta {
+      background: var(--dark);
+      text-align: center;
+      padding: 5rem 5%;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at center, rgba(45,140,78,0.1) 0%, transparent 60%);
+    }
+
+    .cta > * { position: relative; z-index: 1; }
+    .cta .title { color: var(--white); }
+
+    .cta-sub {
+      font-size: 1rem;
+      color: rgba(255,255,255,0.6);
+      max-width: 480px;
+      margin: 0 auto 2.5rem;
+      font-weight: 300;
+      line-height: 1.7;
+    }
+
+    .cta-phone {
+      font-size: 2.5rem;
+      font-weight: 900;
+      color: var(--green-lt);
+      letter-spacing: -0.02em;
+      margin-bottom: 2rem;
+      display: block;
+      text-decoration: none;
+    }
+
+    .cta-phone:hover { color: var(--white); }
+
+    .cta-actions {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* ── CONTACT ── */
+    .contact {
+      background: var(--cream);
+      padding: 6rem 5%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: start;
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      margin-top: 1.5rem;
+    }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 0.85rem 1rem;
+      background: var(--white);
+      border: 2px solid rgba(45,140,78,0.15);
+      border-radius: 8px;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.88rem;
+      color: var(--dark);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    input:focus, textarea:focus, select:focus { border-color: var(--green); }
+    textarea { resize: vertical; min-height: 100px; }
+
+    .submit-btn {
+      background: var(--green);
+      color: var(--white);
+      border: none;
+      padding: 0.9rem 2rem;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s;
+      width: 100%;
+    }
+
+    .submit-btn:hover { background: var(--green-lt); }
+
+    .contact-info { margin-top: 1.5rem; }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+      font-size: 0.92rem;
+    }
+
+    .contact-icon {
+      width: 42px; height: 42px;
+      background: rgba(45,140,78,0.1);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .contact-item a { color: var(--green); text-decoration: none; font-weight: 600; }
+    .contact-item a:hover { text-decoration: underline; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--dark);
+      padding: 3rem 5%;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 3rem;
+    }
+
+    .footer-logo {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--white);
+      display: block;
+      margin-bottom: 0.5rem;
+      text-decoration: none;
+    }
+
+    .footer-logo .green { color: var(--green-lt); }
+
+    .footer-desc {
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.35);
+      line-height: 1.7;
+      max-width: 260px;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .fsoc {
+      width: 36px; height: 36px;
+      border: 2px solid rgba(255,255,255,0.12);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: rgba(255,255,255,0.4);
+      text-decoration: none;
+      font-size: 0.8rem;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .fsoc:hover { border-color: var(--green-lt); color: var(--green-lt); }
+
+    .footer-col h4 {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--green-lt);
+      margin-bottom: 1rem;
+    }
+
+    .footer-col ul { list-style: none; }
+    .footer-col li { margin-bottom: 0.5rem; }
+    .footer-col a {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.4);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer-col a:hover { color: var(--white); }
+
+    .footer-bottom {
+      background: #111;
+      padding: 1.25rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.2);
+    }
+
+    .footer-bottom a { color: var(--green-lt); text-decoration: none; }
+
+    /* ── MOBILE ── */
+    @media (max-width: 960px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-right { min-height: 300px; }
+      .hero-left { padding: 120px 5% 60px; }
+      .services-grid { grid-template-columns: 1fr 1fr; }
+      .why { grid-template-columns: 1fr; gap: 3rem; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .contact { grid-template-columns: 1fr; gap: 3rem; }
+      footer { grid-template-columns: 1fr 1fr; }
+      .nav-links { display: none; }
+    }
+
+    @media (max-width: 600px) {
+      section { padding: 4rem 4%; }
+      .services-grid { grid-template-columns: 1fr; }
+      .why-features { grid-template-columns: 1fr; }
+      footer { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .cta-phone { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-logo"><span class="green">Mow</span> to <span class="snow-icon">Snow</span></a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="tel:6124086260" class="nav-cta">Call Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left">
+      <div class="hero-tag">Owner-Operated · Minneapolis, MN</div>
+      <h1>Your Yard.<br /><span class="green">Every Season.</span></h1>
+      <p class="hero-desc">Lawn care, snow removal, landscaping, and pressure washing — all from one trusted team. Owner-operated, locally loved, serving Minneapolis and surrounding areas year-round.</p>
+      <div class="hero-actions">
+        <a href="tel:6124086260" class="btn-green">Call (612) 408-6260</a>
+        <a href="#contact" class="btn-outline">Get a Free Quote</a>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-item">
+          <div class="trust-num">5.0</div>
+          <div class="trust-label">Star Reviews</div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-num">5+</div>
+          <div class="trust-label">Years in Business</div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-num">100%</div>
+          <div class="trust-label">Owner-Operated</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-right-summer">
+        <div class="season-label season-summer">MOW</div>
+      </div>
+      <div class="hero-right-divider"></div>
+      <div class="hero-right-winter">
+        <div class="season-label season-winter">SNOW</div>
+      </div>
+      <div class="hero-right-badge">
+        <div class="badge-icon">🔄</div>
+        <div class="badge-text">Year-Round</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="services-header">
+      <div>
+        <p class="label">What We Do</p>
+        <h2 class="title">Full-Service,<br />Every Season</h2>
+        <p class="sub">One crew, one number, all year. No scrambling to find a different guy when the seasons change.</p>
+      </div>
+      <a href="tel:6124086260" class="btn-green">Call for a Quote</a>
+    </div>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-card-icon">🌿</div>
+        <div class="service-card-name">Lawn Mowing</div>
+        <div class="service-card-desc">Weekly and bi-weekly mowing with trimming, edging, and blowing. Your yard stays sharp all season.</div>
+        <div class="service-card-season season-s">Spring / Summer</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card-icon">❄️</div>
+        <div class="service-card-name">Snow Removal</div>
+        <div class="service-card-desc">Reliable driveway and walkway clearing. We email you our game plan before every storm — start times, finish times, the works.</div>
+        <div class="service-card-season season-w">Winter</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card-icon">🍂</div>
+        <div class="service-card-name">Spring & Fall Cleanups</div>
+        <div class="service-card-desc">Full leaf removal, bed cleanup, and seasonal prep to keep your property looking its best year-round.</div>
+        <div class="service-card-season season-s">Spring / Fall</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card-icon">🌱</div>
+        <div class="service-card-name">Fertilization</div>
+        <div class="service-card-desc">Keep your lawn green and healthy with professional fertilization treatments tailored to Minnesota soil.</div>
+        <div class="service-card-season season-s">Spring / Summer</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card-icon">🪨</div>
+        <div class="service-card-name">Landscaping</div>
+        <div class="service-card-desc">Mulch, sod, rock, black dirt, and landscape block installation. Transform your outdoor space.</div>
+        <div class="service-card-season season-y">Year-Round</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card-icon">💦</div>
+        <div class="service-card-name">Pressure Washing</div>
+        <div class="service-card-desc">Driveways, siding, patios, decks — bring them back to life. Commercial and residential.</div>
+        <div class="service-card-season season-s">Spring / Summer</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card-icon">🪵</div>
+        <div class="service-card-name">Deck Staining</div>
+        <div class="service-card-desc">Deck staining and painting to protect and refresh your outdoor living space.</div>
+        <div class="service-card-season season-s">Summer</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card-icon">🌳</div>
+        <div class="service-card-name">Hedge Trimming</div>
+        <div class="service-card-desc">Clean, even hedges and shrub trimming to keep your property polished.</div>
+        <div class="service-card-season season-s">Spring / Summer</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why" id="why">
+    <div>
+      <p class="label">Why Mow to Snow</p>
+      <h2 class="title" style="color:var(--white);">Owner-Operated.<br />Locally Trusted.</h2>
+      <p class="why-body">
+        Mow to Snow is run by John — not a call center, not a franchise. When you call, you're talking to the person who shows up at your house. That's the difference.
+      </p>
+      <p class="why-body">
+        We've been taking care of Minneapolis properties for 5+ years, and our customers stick with us season after season because we show up, communicate, and do the work right.
+      </p>
+      <blockquote class="why-quote">"John and his team are reliable, detail-oriented, and proactive. We get an email before every snow event with the game plan."<br />— Nextdoor Review</blockquote>
+    </div>
+    <div class="why-features">
+      <div class="why-feature">
+        <div class="why-feature-icon">📧</div>
+        <div class="why-feature-name">Proactive Updates</div>
+        <div class="why-feature-desc">We email you the plan before every storm or service — no guessing.</div>
+      </div>
+      <div class="why-feature">
+        <div class="why-feature-icon">👤</div>
+        <div class="why-feature-name">Owner-Operated</div>
+        <div class="why-feature-desc">You talk to John. John does the work. That simple.</div>
+      </div>
+      <div class="why-feature">
+        <div class="why-feature-icon">🔄</div>
+        <div class="why-feature-name">Year-Round Service</div>
+        <div class="why-feature-desc">One crew for every season — no switching providers mid-year.</div>
+      </div>
+      <div class="why-feature">
+        <div class="why-feature-icon">⭐</div>
+        <div class="why-feature-name">5-Star Reviews</div>
+        <div class="why-feature-desc">Perfect rating from customers who've been with us for years.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews" id="reviews">
+    <div class="reviews-header">
+      <p class="label">What Customers Say</p>
+      <h2 class="title" style="color:var(--white);">5.0 Stars. Every Time.</h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+        <p class="review-text">"John Webb has been doing my lawn and snow removal for several years. Excellent work for summer lawn and winter snow. Reliable and always communicates."</p>
+        <div class="review-author">— Multi-Year Customer</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+        <p class="review-text">"Highly recommend! They email us their game plan before every snow event, including expected start and finish times. That level of communication is rare."</p>
+        <div class="review-author">— Nextdoor Review</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+        <p class="review-text">"Exceptional lawn care and snow removal services. Reliable, great communication, and reasonable rates. We've had them for years and wouldn't switch."</p>
+        <div class="review-author">— Minneapolis Homeowner</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREAS -->
+  <section class="areas">
+    <div class="areas-header">
+      <p class="label">Where We Work</p>
+      <h2 class="title">Service Areas</h2>
+      <p class="sub" style="margin: 1rem auto 0; text-align: center;">We serve Minneapolis and surrounding communities. If you're nearby, we'll take care of you.</p>
+    </div>
+    <div class="areas-grid">
+      <div class="area-pill">Minneapolis</div>
+      <div class="area-pill">Robbinsdale</div>
+      <div class="area-pill">Crystal</div>
+      <div class="area-pill">St. Louis Park</div>
+      <div class="area-pill">Golden Valley</div>
+      <div class="area-pill">Brooklyn Park</div>
+      <div class="area-pill">Brooklyn Center</div>
+      <div class="area-pill">New Hope</div>
+      <div class="area-pill">Plymouth</div>
+      <div class="area-pill">& Surrounding Areas</div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <p class="label">Ready to Get Started?</p>
+    <h2 class="title" style="color:var(--white);">One Call. Every Season Covered.</h2>
+    <a href="tel:6124086260" class="cta-phone">(612) 408-6260</a>
+    <p class="cta-sub">Call or text for a free quote. Or fill out the form below and we'll get back to you.</p>
+    <div class="cta-actions">
+      <a href="tel:6124086260" class="btn-green">Call John Now</a>
+      <a href="#contact" class="btn-outline">Get a Free Quote</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div>
+      <p class="label">Get a Quote</p>
+      <h2 class="title">Free Estimates.<br />No Pressure.</h2>
+      <p class="sub">Tell us what you need and we'll get back to you with a fair, honest quote. Residential and commercial.</p>
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <a href="tel:6124086260">(612) 408-6260</a>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <span>Minneapolis, MN &<br />surrounding areas</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📸</div>
+          <a href="https://www.instagram.com/mowtosnowss/" target="_blank">@mowtosnowss on Instagram</a>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📘</div>
+          <a href="https://www.facebook.com/mowtosnowss/" target="_blank">Mow to Snow on Facebook</a>
+        </div>
+      </div>
+    </div>
+    <div>
+      <form class="contact-form" onsubmit="return false;">
+        <div class="form-row">
+          <input type="text" placeholder="First Name" />
+          <input type="text" placeholder="Last Name" />
+        </div>
+        <input type="email" placeholder="Email" />
+        <input type="tel" placeholder="Phone" />
+        <input type="text" placeholder="Address / Neighborhood" />
+        <select>
+          <option value="" disabled selected>What do you need?</option>
+          <option>Lawn Mowing (Weekly/Bi-Weekly)</option>
+          <option>Snow Removal</option>
+          <option>Spring / Fall Cleanup</option>
+          <option>Landscaping (Mulch, Sod, Rock)</option>
+          <option>Pressure Washing</option>
+          <option>Deck Staining / Painting</option>
+          <option>Hedge Trimming</option>
+          <option>Fertilization</option>
+          <option>Multiple Services / Year-Round</option>
+          <option>Other</option>
+        </select>
+        <textarea placeholder="Tell us about your property and what you're looking for..."></textarea>
+        <button type="submit" class="submit-btn">Get My Free Quote</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand">
+      <a href="#" class="footer-logo"><span class="green">Mow</span> to Snow</a>
+      <p class="footer-desc">Owner-operated lawn care, snow removal & landscaping in Minneapolis, MN. One crew, every season. Call (612) 408-6260.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/mowtosnowss/" target="_blank" class="fsoc">ig</a>
+        <a href="https://www.facebook.com/mowtosnowss/" target="_blank" class="fsoc">fb</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Lawn Mowing</a></li>
+        <li><a href="#services">Snow Removal</a></li>
+        <li><a href="#services">Landscaping</a></li>
+        <li><a href="#services">Pressure Washing</a></li>
+        <li><a href="#services">Deck Staining</a></li>
+        <li><a href="#services">Cleanups</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Free Quote</a></li>
+        <li><a href="tel:6124086260">Call (612) 408-6260</a></li>
+      </ul>
+    </div>
+  </footer>
+  <div class="footer-bottom">
+    <span>&copy; 2026 Mow to Snow Seasonal Solutions &middot; Minneapolis, MN</span>
+    <a href="tel:6124086260">(612) 408-6260</a>
+  </div>
+
+</body>
+</html>
